@@ -1,0 +1,6 @@
+{
+  "name": "CINEVERSE",
+  "description": "Every Universe Has a Story. Explore 13 cinematic universes across chronological, release, and curated viewing paths without spoilers or clutter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

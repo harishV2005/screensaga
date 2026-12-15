@@ -1,0 +1,441 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore the Multiverse — CINEVERSE</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cb2e310bc10d1ef9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-gold': '#D4AF37',
+        'mcu-red': '#B91C1C',
+        'mcu-gold': '#EAB308',
+        'mcu-surface': '#181012',
+        'potter-midnight': '#0F172A',
+        'potter-burgundy': '#7F1D1D',
+        'starwars-navy': '#0B1120',
+        'bond-silver': '#94A3B8',
+        'xmen-steel': '#1E3A5F',
+        'dc-slate': '#0F172A',
+        'fast-orange': '#EA580C',
+        'fast-neon': '#06B6D4',
+        'jurassic-forest': '#14532D',
+        'jurassic-amber': '#D97706',
+        'middleearth-bronze': '#92400E',
+        'transformers-blue': '#2563EB',
+        'mi-crimson': '#991B1B',
+        'pirates-ocean': '#0E7490',
+        'monster-amber': '#B45309',
+        'light-primary': '#735C00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D4AF37',
+        'light-on-primary-container': '#554300',
+        'light-secondary': '#6D5D2F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7E1A6',
+        'light-on-secondary-container': '#736334',
+        'light-tertiary': '#415BA4',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#97B0FF',
+        'light-on-tertiary-container': '#254188',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F0',
+        'light-on-background': '#1F1B13',
+        'light-surface': '#FFF8F0',
+        'light-surface-dim': '#E1D9CC',
+        'light-surface-bright': '#FFF8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FBF3E5',
+        'light-surface-container': '#F5EDDF',
+        'light-surface-container-high': '#EFE7DA',
+        'light-surface-container-highest': '#EAE1D4',
+        'light-on-surface': '#1F1B13',
+        'light-surface-variant': '#EDE1CA',
+        'light-on-surface-variant': '#4D4635',
+        'light-outline': '#7F7663',
+        'light-outline-variant': '#D0C5AF',
+        'dark-primary': '#F2CA50',
+        'dark-on-primary': '#3C2F00',
+        'dark-primary-container': '#D4AF37',
+        'dark-on-primary-container': '#241A00',
+        'dark-secondary': '#DAC58D',
+        'dark-on-secondary': '#3C2F05',
+        'dark-secondary-container': '#544519',
+        'dark-on-secondary-container': '#F7E1A6',
+        'dark-tertiary': '#BFCDFF',
+        'dark-on-tertiary': '#082B72',
+        'dark-tertiary-container': '#97B0FF',
+        'dark-on-tertiary-container': '#00174B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#16130B',
+        'dark-on-background': '#EAE1D4',
+        'dark-surface': '#16130B',
+        'dark-surface-dim': '#16130B',
+        'dark-surface-bright': '#3D392F',
+        'dark-surface-container-lowest': '#110E07',
+        'dark-surface-container-low': '#1F1B13',
+        'dark-surface-container': '#231F17',
+        'dark-surface-container-high': '#2D2A21',
+        'dark-surface-container-highest': '#38342B',
+        'dark-on-surface': '#EAE1D4',
+        'dark-surface-variant': '#4D4635',
+        'dark-on-surface-variant': '#D0C5AF',
+        'dark-outline': '#99907C',
+        'dark-outline-variant': '#4D4635',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'poster-zoom': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'poster-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'poster-zoom': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Global Navigation Bar (Shell Parity) -->
+    <header class="sticky top-0 z-50 border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface/90 dark:bg-dark-surface/90 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="../cineverse-home/CineverseHome.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary rounded">
+          <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-headline-md" aria-hidden="true">theaters</span>
+          <span class="font-headline text-title-lg tracking-widest uppercase text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">CINEVERSE</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../cineverse-home/CineverseHome.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change py-1" data-design-text-token="label-lg">Home</a>
+          <a href="ExploreMultiverse.html" class="font-label text-label-lg text-light-primary dark:text-dark-primary border-b-2 border-light-primary dark:border-dark-primary py-1" data-design-text-token="label-lg">Universes</a>
+          <a href="../cineverse-home/CineverseHome.html#featured" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change py-1" data-design-text-token="label-lg">Movies &amp; Series</a>
+          <a href="../mcu-universe/McuUniverseExperience.html" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change py-1" data-design-text-token="label-lg">Timeline Guides</a>
+          <a href="#universe-search" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change py-1" data-design-text-token="label-lg">Search</a>
+          <a href="../cineverse-home/CineverseHome.html#about-cineverse" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change py-1" data-design-text-token="label-lg">About</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#universe-search" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Focus universe search" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Banner Header -->
+      <section class="relative overflow-hidden border-b border-light-outline-variant dark:border-dark-outline-variant bg-dark-surface-container-lowest">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdfv77c2vEL1HcWxglf4F9_MKbl3-RBDhxlveWvAcQXH2_DdtX8IVHQDKu4hYP1RVFzf5n4P7-z1YfiR6YiMIaUACvC_s_057RgL-gC5T5htzHtgXrrkM8iezTTV0sDaeLokxpyttgLa2rExacY_1aM3O9KiO9Llgxu_17cN21cmL77z0-Gnn-DPQM3UUf8ycEUgut4j-ll2Pp2nyrI-li5u4uXZ9F-aCcnTAxmOoHx248Ie4JQXUbnmvgiAFEehY" alt="Multiverse cosmic banner" class="absolute inset-0 w-full h-full object-cover opacity-45" data-stitch-original-src="14ce1877fbf1fc34===../../images/banner_starwars_galaxy.jpg">
+        <div class="absolute inset-0 bg-gradient-to-b from-dark-surface/60 via-dark-surface/80 to-dark-surface"></div>
+        <div class="relative max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+          <div class="max-w-3xl flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm uppercase tracking-widest text-dark-primary" data-design-text-token="mono-sm">13 Curated Cinematic Worlds</span>
+            <h1 class="font-display text-display-md-mobile md:text-display-md text-dark-on-surface uppercase" data-design-text-token="display-md">
+              EXPLORE THE MULTIVERSE
+            </h1>
+            <p class="font-body text-body-lg text-dark-on-surface-variant" data-design-text-token="body-lg">
+              Choose your universe. Discover its complete story.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Search & Category Filters -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl pb-gutter-lg">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+          <!-- COMPONENT: searchbar-standard -->
+          <form id="universe-search" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="w-full lg:max-w-md flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant focus-within:border-dark-primary">
+            <span class="material-symbols-outlined text-dark-on-surface-variant text-title-lg" aria-hidden="true">search</span>
+            <input id="universe-filter-input" type="search" aria-label="Filter franchises" placeholder="Filter universes by name or theme..." class="w-full bg-transparent border-none focus:ring-0 font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant">
+          </form>
+
+          <!-- Category Filter Pills -->
+          <div role="tablist" aria-label="Franchise categories" class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" data-filter="all" class="filter-pill px-gutter-md py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm uppercase tracking-wider">All</button>
+            <button type="button" data-filter="superhero" class="filter-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm uppercase tracking-wider">Superhero</button>
+            <button type="button" data-filter="fantasy" class="filter-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm uppercase tracking-wider">Fantasy</button>
+            <button type="button" data-filter="scifi" class="filter-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm uppercase tracking-wider">Science Fiction</button>
+            <button type="button" data-filter="action" class="filter-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm uppercase tracking-wider">Action</button>
+            <button type="button" data-filter="adventure" class="filter-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm uppercase tracking-wider">Adventure</button>
+            <button type="button" data-filter="monsters" class="filter-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm uppercase tracking-wider">Monsters</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 13 Franchise Directory Grid -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div id="directory-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="superhero" data-name="Marvel Cinematic Universe MCU" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCj0pM8tRoZw2hOVueoxeS3PF0bbhenietByQvnYhTjmj7LQLxqazGFUEpi4a0iMZ8u6qCfbPeuSx1EBnjshHkhY8SAEKcM8HazWDNbKIREEO37kyJrdjwinSmm3gMB0Be3t30f-VHcqNOq0YAtuHCciPJ2sBnwWaK4LYtSc-bLCH1LIiYvGt2DZlDmWVd3rsJ7GOLm09cjcZQFcshfJoxPsh6tnsGr4VHUchXrYJhWFQJNzNbQriTuzgiv6w" alt="MCU" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-poster-zoom" data-stitch-original-src="d168f0a5976afc1f===../../images/hero_mcu_avengers.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-mcu-gold uppercase">Superhero • 54 Titles</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Marvel Cinematic Universe</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Deep red, obsidian, and gold futuristic timeline experience.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="fantasy" data-name="Harry Potter Wizarding World" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBB60aUT87rTCK9gpovgG4ahK-kK8wcO5_is0X9ZuLUBF-Dse3scLem8b3dyBzNda7vn0KzviuRD8BNCbKL2ij7Yvd305C1ZDzhEFG084wrerHNIDX0RohzQlHQABnX5fKBnll27L1CHo8trNYWOhYZkH2YOcTBZJCMY6EYGaiDIS1YhMymwA5HJlugvEyXeONEPuodYbhqU3pv3_z-uLea6rEB6E5Ugfbn9Gzxlv-V5yc8OwFJCLT2Zkw3pJQanm_3" alt="Wizarding World" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-poster-zoom" data-stitch-original-src="8dc3735f75be45a9===../../images/franchise_potter_magic.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-dark-primary uppercase">Fantasy • 11 Films</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Harry Potter / Wizarding World</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Midnight blue, burgundy, and parchment-inspired magical timeline.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="scifi" data-name="Star Wars Canon Legends" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdfv77c2vEL1HcWxglf4F9_MKbl3-RBDhxlveWvAcQXH2_DdtX8IVHQDKu4hYP1RVFzf5n4P7-z1YfiR6YiMIaUACvC_s_057RgL-gC5T5htzHtgXrrkM8iezTTV0sDaeLokxpyttgLa2rExacY_1aM3O9KiO9Llgxu_17cN21cmL77z0-Gnn-DPQM3UUf8ycEUgut4j-ll2Pp2nyrI-li5u4uXZ9F-aCcnTAxmOoHx248Ie4JQXUbnmvgiAFEehY" alt="Star Wars" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-poster-zoom" data-stitch-original-src="14ce1877fbf1fc34===../../images/banner_starwars_galaxy.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-dark-primary uppercase">Science Fiction • Canon &amp; Legends</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Star Wars</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Deep-space holographic interface separated by galactic eras.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="action" data-name="James Bond 007" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKWfKrXywsq41jBFLYCIf9NnzVNuVwarRSoPSL6VeaHjM0TuY2rW6jyJmscqMzoHTEbHketNifPQ8kpD3TkjWrkcC00XkXev_YaWkuo66coMQPe8ShJoSQo4nWOEo4FgxiCEVPXo2yQz5Na81nt-wbwm1xFs4zKRsy6c7vfs9a62LTqrWPIlMDJpOAmaZHXuSJhHMQAfQt82zsg31I4957i3OYBXKRJ8_jjjJTpwhHZRb7SBiRLLTjCTs8yCM" alt="James Bond" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-poster-zoom" data-stitch-original-src="938f30c469f0866c===../../images/franchise_bond_spy.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-bond-silver uppercase">Action • 6 Actor Eras</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">James Bond</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Minimal luxury spy aesthetic across every 007 actor era.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="superhero" data-name="X-Men Universe Fox" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <div class="absolute inset-0 bg-gradient-to-br from-xmen-steel via-dark-surface-container to-dark-surface"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-bond-silver uppercase">Superhero • 14 Films</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">X-Men Universe</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Metallic silver &amp; dark blue mutant timeline branches.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="superhero" data-name="DC Universe DCU DCEU Batman" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_kLHbolkCN3QLJp8RJs3JkDOLeDfB93NREuPSitflPKVj8H2KOoxjkutM7dbQ_t2f96aLdhBCKNWhVNGIsiR74DGH4XfdGNVPIHJlus9ogUhT_Rcuu-7ZfbFTQjWbl0kTne6O6eH7QGnpamcAsxzKW321jYPW95qyXVx3Ik_2-QRGhstUrW8tfvE2-WehrRNi21ipDuj3fj9iBhvcBxXlaVtC3TBwGiHLapUJADONzJwqUmJQBzZ5i61WOfw" alt="DC Universe" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-poster-zoom" data-stitch-original-src="e24216b98ac30ab3===../../images/franchise_dc_gotham.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-bond-silver uppercase">Superhero • 4 Continuities</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">DC Universe</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Separate continuity tracks for DCU, DCEU, Nolan, and Reeves Batman.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="action" data-name="Fast and Furious" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrWLUibdPr5vFd9Z-ydHZXjnnxOLWQUdcIFAao_XrMlEc7Rpwi_kn8DGdMmfknxeBFJb0uoQMH2tf-0qMA32JR9Gnwn8BnPUrWKDXq5SJ3d7sxdI0IsrLFzH1qOmAPqs6LYfUtVoBmR2G_m7NjhKCfzrNsmK49z5E2KF08bxcl8GK9fSDln8XgwC_63dpYpQx4wGVj2J-NLs42xMbqwnf_zZiR9n9UvHBLxTnd-594KeWBICjqkHs51BqMtceFp4U" alt="Fast and Furious" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-poster-zoom" data-stitch-original-src="ddec1785ac9cddfd===../../images/franchise_fast_racing.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-fast-neon uppercase">Action • 11 Films</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Fast &amp; Furious</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Neon street-racing interface with speedometer timeline cues.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="adventure monsters" data-name="Jurassic Park World" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzXrqf68mhbHrfsdG35E0WsqVatj-luu3rQnIMq-I4a8wsWIR4RG-F27lJ3-UC3vB9NMO9r8WXa8_V1tFXwKaVfmYKJkpDlNd39M4C75bandZtaOBjXL6bwpi4kJaI9z_GGM3HYM_H26sKC4sEipgnZZgaJMGiGqbeNS_Y8YK4Ia4AMPBVohPQ9BVzlPDxSWe8ZdBwsB8il6a7PTakPnQsUWjAKkyZ6L8g8SLryETbQ7LL9709opVmi7OhVOn0tqmUVHc" alt="Jurassic Park" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-poster-zoom" data-stitch-original-src="654cb18d4cd23a66===../../images/franchise_jurassic_jungle.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-dark-primary uppercase">Adventure • Monsters</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Jurassic Park / Jurassic World</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Forest green and amber fossil-lab timeline across Isla Nublar.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="fantasy adventure" data-name="Middle-earth Lord of the Rings Hobbit" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmduo-5Sg1gWSSQVBFLSQWgCCBkjMzRNttF0iAlGJzDyAqGBoi19V3t7PAMfbkm-RxQHqdhgB2yIPKQvNj-RUIr3ciYpS8o9EbAvE71siwDqq4YBaXiZomKf2W3dX3UrRgZW7Ph7p0VlkK9CLgrKTonmVwDl7B2OAkHqfiYcDxAE6fM0-XSwJPJObp6vYJvsKvnTGun1ePU8d9iAlbE5I9laceZ6tK4EN_iv-Zjt2dzb3ErLSEcIZWXi-sZWKFVEZOqi_Q8vY" alt="Middle-earth" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-poster-zoom" data-stitch-original-src="ffe72d066c75e77f===../../images/franchise_middleearth_peaks.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-dark-primary uppercase">Fantasy • 6 Films</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Middle-earth</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Bronze and forest green historical era-based Hobbit &amp; LOTR timeline.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="scifi action" data-name="Transformers" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDGsogo97hgdJyqUfJ6nI3h4yeq33mzB26zj03N5Rq_XP44lZ-rDmn5rc9rPkauk0G6ZLJpATNdoC3LVZI2Xl-T72DzSgijnihdkvelNXIUZSPX5AE9bTplUhJOn2aBWpezZf6ftIvI9lSuUvRsnf_QvrPjWm9aOl7lZz9fzg-8jgr3ZZ_S0EoWq4QJ0P4e4eMtZnPUbA56H_qyXUYg6-2N7-Za1UP7srDsBIeDbMnu74mJiX5fR1prA6dNPyfD1tKtyw4mr5vY" alt="Transformers" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-poster-zoom" data-stitch-original-src="7c6bce0481386334===../../images/franchise_transformers_cyber.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-dark-tertiary uppercase">Science Fiction • Live &amp; Animated</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Transformers</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Electric blue &amp; gunmetal steel timelines for each continuity.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="action" data-name="Mission Impossible" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <div class="absolute inset-0 bg-gradient-to-br from-mi-crimson/60 via-dark-surface-container to-dark-surface"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-dark-primary uppercase">Action • 8 Missions</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Mission: Impossible</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Classified IMF mission dossier panels in dark red &amp; charcoal.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="adventure" data-name="Pirates of the Caribbean" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrABQ-oKw0MCJ-vmw2zr5KByLo8_YmI5qclnXahffCltKocuNtHaUi1re9zTkBrPosWeHMnnytzk63B0fpGN6DtdMlxWEqTwWMOc7li3ge8drMEHmhCg6GzdT79xsWoGaUbUl4goNd5zfheGyvlDYq1TPJ_SgCEaAzXh6j4FapyIyQV5AxXmFQvF5e16SLKNxBG-c4QqZiUEf-pZB14eWav7hYXv6OaL1Jp-Kvm3DyjOmWI0XQLdSAw_CbbCk5PT6U4gLg" alt="Pirates of the Caribbean" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-poster-zoom" data-stitch-original-src="c5a7d4149bbbc6a6===../../images/franchise_pirates_ocean.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-dark-primary uppercase">Adventure • 5 Voyages</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">Pirates of the Caribbean</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Ocean blue, compass gold, and nautical map timeline markers.</p>
+            </div>
+          </a>
+
+          <a href="../mcu-universe/McuUniverseExperience.html" data-cat="monsters scifi" data-name="MonsterVerse Godzilla Kong" class="franchise-card group relative rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container min-h-72 flex flex-col justify-end transition-transform duration-poster-zoom hover:-translate-y-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6RxgxB77znFHwcKqwVfMIsnNHk3X76UcychUoBSHhU7_EbWm9moCC4WIsf15YAp_Z_MvUHFj6RjK8RdemiLh-OqocqYAovYXQK0eqiGD3fKhdzUnmWf4xvkvUzMaql03z0Fr3F9-GCnARN8UZWMqkB6S7kKAUfI27wdlZOJ4LdrUR-kKUlT-kFaQRLn6O_8kba9gJjO6_erJ2jzcJM2_-hsVsKGM3736nCk8nU0xXpCtWAgoJF8fDv89eEv5UZwp9cwICrOY_" alt="MonsterVerse" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-poster-zoom" data-stitch-original-src="826d5f5dd3da422d===../../images/franchise_monsterverse_titan.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/90 to-dark-surface/30"></div>
+            <div class="relative p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-jurassic-amber uppercase">Monsters • Monarch Archives</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface">MonsterVerse</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Monarch scientific research interface tracking Godzilla and Kong.</p>
+            </div>
+          </a>
+        </div>
+
+        <div id="empty-filter-state" hidden class="p-section text-center rounded-md border border-dark-outline-variant bg-dark-surface-container-low">
+          <p class="font-headline text-title-lg text-dark-on-surface">No matching universes found</p>
+          <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">Clear the search query or switch back to All categories.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-dark-surface-container-lowest py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-dark-primary text-headline-md" aria-hidden="true">theaters</span>
+            <span class="font-headline text-title-lg tracking-widest uppercase text-dark-on-surface">CINEVERSE</span>
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose">
+            Enter the universe. Discover the story. A universal cinematic timeline and viewing-order guide across 13 iconic franchises.
+          </p>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h4 class="font-label text-label-sm uppercase tracking-widest text-dark-primary">Navigation</h4>
+          <a href="../cineverse-home/CineverseHome.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Home</a>
+          <a href="ExploreMultiverse.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Universes</a>
+          <a href="../mcu-universe/McuUniverseExperience.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface">Timeline Guides</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h4 class="font-label text-label-sm uppercase tracking-widest text-dark-primary">Data Sources</h4>
+          <span class="font-body text-body-md text-dark-on-surface-variant">TMDB &amp; IMDb Public Metadata</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const filterInput = document.getElementById('universe-filter-input');
+    const pills = document.querySelectorAll('.filter-pill');
+    const cards = document.querySelectorAll('.franchise-card');
+    const emptyState = document.getElementById('empty-filter-state');
+    let activeCat = 'all';
+
+    function applyFilters() {
+      const q = (filterInput.value || '').toLowerCase().trim();
+      let visible = 0;
+      cards.forEach((card) => {
+        const cats = card.dataset.cat || '';
+        const name = (card.dataset.name || '').toLowerCase();
+        const catMatch = activeCat === 'all' || cats.includes(activeCat);
+        const textMatch = !q || name.includes(q);
+        if (catMatch && textMatch) {
+          card.removeAttribute('hidden');
+          visible++;
+        } else {
+          card.setAttribute('hidden', '');
+        }
+      });
+      if (visible === 0) emptyState.removeAttribute('hidden');
+      else emptyState.setAttribute('hidden', '');
+    }
+
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        activeCat = pill.dataset.filter;
+        pills.forEach((p) => {
+          p.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+          p.classList.add('bg-dark-surface-container', 'text-dark-on-surface-variant');
+        });
+        pill.classList.add('bg-dark-primary', 'text-dark-on-primary');
+        pill.classList.remove('bg-dark-surface-container', 'text-dark-on-surface-variant');
+        applyFilters();
+      });
+    });
+
+    if (filterInput) {
+      filterInput.addEventListener('input', applyFilters);
+    }
+  </script>
+
+
+</body></html>
